@@ -1,0 +1,81 @@
+.scoreboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.scoreboard-container h2 {
+  font-size: 2.2rem;
+  color: var(--primary-text);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.scoreboard-container p {
+  color: var(--secondary-text);
+  font-size: 1.1rem;
+  padding: 2rem 0;
+}
+
+.scores-table {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden; /* Ensures the border-radius is respected by the table cells */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.scores-table thead {
+  background-color: var(--accent-color);
+}
+
+.scores-table th {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--primary-text);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.scores-table tbody tr {
+  border-bottom: 1px solid var(--accent-color);
+  transition: background-color 0.2s ease-in-out;
+}
+
+.scores-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.scores-table tbody tr:hover {
+  background-color: #1c2a4e; /* A slightly lighter shade for hover */
+}
+
+.scores-table td {
+  padding: 1rem 1.5rem;
+  color: var(--secondary-text);
+}
+
+.scores-table td:first-child {
+  font-weight: 600;
+  color: var(--primary-text);
+}
+
+.download-btn {
+  background-color: var(--highlight-color);
+  margin-top: 1rem;
+}
+
+.back-btn {
+  background-color: var(--accent-color);
+  border: 1px solid var(--card-bg);
+}
+
+.back-btn:hover {
+  background-color: #1a4a8a;
+}

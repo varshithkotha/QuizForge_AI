@@ -1,0 +1,28 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 2.5rem;
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-text);
+}
+
+.login-btn {
+    width: 100%;
+    max-width: 400px;
+    padding: 0.9rem;
+    font-size: 1.1rem;
+}

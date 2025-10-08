@@ -1,0 +1,32 @@
+{
+    "varshith": [
+        {
+            "subject": "Artificial Intelligence",
+            "score": "3/5"
+        },
+        {
+            "subject": "Artificial Intelligence",
+            "score": "8/10"
+        }
+    ],
+    "chary": [
+        {
+            "subject": "Film & Cinema",
+            "score": "3/5"
+        },
+        {
+            "subject": "World Cuisine",
+            "score": "5/5"
+        }
+    ],
+    "BhanuTharan": [
+        {
+            "subject": "Programming",
+            "score": "5/5"
+        },
+        {
+            "subject": "Programming",
+            "score": "5/5"
+        }
+    ]
+}

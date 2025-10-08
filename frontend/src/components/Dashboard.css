@@ -1,0 +1,35 @@
+.dashboard-container {
+    text-align: center;
+}
+
+.dashboard-container h2 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.dashboard-container p {
+    color: var(--secondary-text);
+    margin-bottom: 2.5rem;
+}
+
+.quiz-form {
+    gap: 1.5rem;
+}
+
+.quiz-form .form-group {
+    text-align: left;
+}
+.quiz-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--secondary-text);
+}
+
+.start-quiz-btn {
+    margin-top: 1rem;
+    width: 100%;
+    max-width: 400px;
+    padding: 0.9rem;
+    font-size: 1.1rem;
+}

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --primary-bg: #121222;
+  --secondary-bg: #1A1A2E;
+  --card-bg: #16213E;
+  --primary-text: #EFEFEF;
+  --secondary-text: #A7A9BE;
+  --accent-color: #0F3460;
+  --highlight-color: #E94560;
+  --success-color: #50C878;
+  --error-color: #E94560;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem;
+  background-color: var(--secondary-bg);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.app-header {
+  padding: 1.5rem 2rem;
+  background-color: var(--card-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--accent-color);
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-text);
+}
+
+.app-header span {
+  color: var(--highlight-color);
+}
+
+.app-header button, .btn {
+  background-color: var(--highlight-color);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.app-header button:hover, .btn:hover {
+  background-color: #c73a51;
+  transform: translateY(-2px);
+}
+
+.main-content {
+  padding: 2rem;
+}
+
+/* Form Styles */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.form-container h2 {
+  color: var(--primary-text);
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: var(--accent-color);
+  border: 1px solid #2a4a75;
+  border-radius: 8px;
+  color: var(--primary-text);
+  font-size: 1rem;
+}
+
+.form-group input::placeholder {
+  color: var(--secondary-text);
+}
+
+.form-container p {
+  color: var(--secondary-text);
+}
+
+.form-container a {
+  color: var(--highlight-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.error-message {
+  color: var(--error-color);
+  margin-top: -1rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
